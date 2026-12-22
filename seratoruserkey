@@ -1,0 +1,18 @@
+[
+  {
+    "device_id": "ded28c906b8fa6b3",
+    "key": "lopez",
+    "expirydate": "31-12-2025",
+    "Allowoffline": true,
+    "Notes": "need to pay 100"
+  },
+  
+  {
+    "device_id": "77f4fba71e98275f",
+    "key": "serato",
+    "expirydate": "31-12-2030",
+        "Allowoffline": true,
+    "Notes": "mine"
+  },
+  
+]
